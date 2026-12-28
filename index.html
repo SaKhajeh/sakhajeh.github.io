@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salman Khajeh, AI for science and materials</title>
+<meta name="description" content="Salman Khajeh is a nanotechnology PhD candidate at Sharif University of Technology working on AI for science, materials design and nanocatalysts. He also builds AI products.">
+<link rel="canonical" href="https://sakhajeh.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Salman Khajeh">
+<meta property="og:description" content="Nanotechnology PhD candidate at Sharif University of Technology. AI for science and materials discovery.">
+<meta property="og:url" content="https://sakhajeh.github.io/">
+<meta property="og:image" content="https://sakhajeh.github.io/assets/salman-khajeh.jpg">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/mona-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Salman Khajeh",
+  "url": "https://sakhajeh.github.io/",
+  "image": "https://sakhajeh.github.io/assets/salman-khajeh.jpg",
+  "email": "mailto:salman.khajeh68@sharif.edu",
+  "jobTitle": "PhD candidate in nanotechnology",
+  "affiliation": { "@type": "CollegeOrUniversity", "name": "Sharif University of Technology" },
+  "sameAs": ["https://github.com/SaKhajeh"]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top wrap">
+  <a class="top-name" href="#main">Salman Khajeh</a>
+  <nav aria-label="Sections">
+    <a href="#research">Research</a>
+    <a href="#publications">Publications</a>
+    <a href="#code">Code</a>
+    <a href="#work">Work</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="intro wrap">
+    <div class="slab"><img src="assets/salman-khajeh.jpg" width="560" height="700" alt="Portrait of Salman Khajeh"></div>
+    <div class="hello">
+      <h1>I use AI to find and design new materials.</h1>
+      <p class="lead">I’m Salman Khajeh, a nanotechnology PhD candidate at Sharif University of Technology in Tehran. My research is in AI for science, from predicting and designing materials to agents that read the scientific literature. I also build AI products.</p>
+    </div>
+    <figure class="particle">
+      <canvas id="catalyst" role="img" aria-label="A rotating 3D nanoparticle. Red molecules land on its surface, react and leave as green molecules."></canvas>
+      <figcaption>A nanocatalyst at work: red molecules land, react and leave green. Drag to turn it.</figcaption>
+    </figure>
+  </section>
+
+  <section id="research" class="wrap split">
+    <h2>Research</h2>
+    <div class="body">
+      <p class="big">I work on AI for science: using machine learning, language models and simulation to help people understand, discover and make new materials.</p>
+      <p>My background is in chemical engineering and nanotechnology, so I look at these methods from the materials side. I’m interested in how to predict a property before anyone runs the experiment, how to design a structure backwards from the property you want, and how to put the knowledge buried in papers and patents to work.</p>
+    </div>
+  </section>
+
+  <section class="topics wrap" aria-label="Research topics">
+    <article>
+      <figure>
+        <a href="assets/topic-avrseek-pipeline.png" aria-label="Open the AVRSeek figure at full size"><img src="assets/topic-avrseek-pipeline.png" width="1155" height="981" loading="lazy" alt="Flowchart of AVRSeek: a PDF is parsed, scored for evidence, read by text, table and scheme models, reconciled, standardized and turned into route outputs."></a>
+      </figure>
+      <h3>AI that reads the literature</h3>
+      <p>Agents built on language and vision models turn text, tables and reaction schemes into structured data that a chemist can check against the source.</p>
+      <p class="credit">Figure 1 from our <a href="#paper-avrseek">AVRSeek</a> poster, 2026</p>
+    </article>
+    <article>
+      <figure>
+        <img src="assets/topic-boron-nitride.jpg" width="1300" height="1000" loading="lazy" alt="3D model of a boron nitride sheet with several pores. The atoms at the pore edges are red.">
+      </figure>
+      <h3>Inverse design of materials</h3>
+      <p>Neural networks trained on molecular dynamics learn how pores control heat flow in two-dimensional boron nitride, then help find better pore patterns.</p>
+      <p class="credit">Illustration for our <a href="#paper-bn">boron nitride paper</a>, 2025</p>
+    </article>
+    <article>
+      <figure>
+        <img src="assets/topic-nanocatalyst.jpg" width="1300" height="1000" loading="lazy" alt="3D model of a nanoparticle with part of its surface rebuilt in green. Red molecules approach on the left and green ones leave on the right.">
+      </figure>
+      <h3>Nanocatalysts for medicines</h3>
+      <p>My PhD develops an AI system that helps choose, redesign and test catalysts for making drug ingredients.</p>
+      <p class="credit">Illustration of a redesigned nanocatalyst</p>
+    </article>
+    <article>
+      <figure>
+        <img src="assets/topic-silica-composite.jpg" width="1300" height="1000" loading="lazy" alt="3D model of a transparent green resin block filled with white silica spheres dotted with red coupling molecules.">
+      </figure>
+      <h3>Nanocomposites</h3>
+      <p>In the laboratory, I studied how the amount, size and surface treatment of silica particles change the strength of dental composites.</p>
+      <p class="credit">Illustration for our <a href="#paper-dental">dental composite papers</a>, 2015 and 2018</p>
+    </article>
+  </section>
+
+  <section class="lab" id="lab">
+    <div class="wrap">
+      <h2>Watch an AI look for a better catalyst</h2>
+      <p class="lab-text">Each column is a catalyst that could be made, and its height is the yield the AI expects. The AI tests one, learns from the result and picks the next. Click a column to choose an experiment yourself, or drag to turn the landscape.</p>
+      <p class="reading" id="reading"></p>
+      <div class="view">
+        <canvas id="search" role="img" aria-label="A 3D landscape of possible catalysts. Red markers show the experiments an AI has chosen. Around them, columns rise and turn green where the model expects a high yield."></canvas>
+        <span id="tag" hidden>Best so far</span>
+      </div>
+      <div class="lab-foot">
+        <div class="buttons">
+          <button type="button" id="again">Start a new search</button>
+          <button type="button" id="pause" class="quiet">Pause</button>
+        </div>
+        <p class="note">This is a simulation with invented yields, but the learning is real: a Gaussian process running in your browser. My PhD plans the same kind of loop with laboratory experiments.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="education" class="wrap split">
+    <h2>Education</h2>
+    <div class="body">
+      <dl class="dates">
+        <div><dt>2024 to 2028 (expected)</dt><dd>PhD in nanotechnology, AI for nanocatalyst discovery<br><span>Sharif University of Technology</span><br><span>Supervised by <a href="https://scholar.google.com/citations?user=pRyJ6FkAAAAJ">Mohammad Hossein Rohban</a>, <a href="https://scholar.google.com/citations?user=41J832IAAAAJ">Tayebeh Hamzehlouyan</a> and <a href="https://scholar.google.com/citations?user=r1eUgooAAAAJ">Mohammad Imani</a></span></dd></div>
+        <div><dt>2012 to 2014</dt><dd>MSc in chemical engineering<br><span>Iran University of Science and Technology</span></dd></div>
+        <div><dt>2008 to 2012</dt><dd>BSc in chemical engineering<br><span>Iran University of Science and Technology</span></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="publications" class="wrap split">
+    <h2>Publications</h2>
+    <div class="body">
+      <article class="paper feature" id="paper-llm">
+        <h3><a href="https://aikr.irandoc.ac.ir/article_742920.html">Comparative evaluation of large language models for evidence-aware extraction of antiviral synthesis routes from scientific literature and patents</a></h3>
+        <p class="cite"><b>S. Khajeh</b>, M. Imani. <i>Artificial Intelligence and Knowledge Representation</i>, e742920 (2026). Accepted, in press.</p>
+        <p>We gave four language models the same 11 acyclovir papers and patents. The choice of model changed the results of a single prompt, but splitting the work into a multi-step pipeline made a bigger difference to how complete and traceable the routes were. The study counts steps and does not measure accuracy.</p>
+      </article>
+      <article class="paper feature" id="paper-avrseek">
+        <h3><a href="https://github.com/SaKhajeh/AVRSeek-Conf">AVRSeek: Multimodal evidence-aware extraction of antiviral synthesis routes</a></h3>
+        <p class="cite"><b>S. Khajeh</b>, M. Imani. Poster, 33rd National and 11th International <i>Iranian Conference on Biomedical Engineering</i> (ICBME 2026), Isfahan. ISC-indexed conference, to appear in IEEE Xplore.</p>
+        <p>An AI agent that rebuilds multi-step synthesis routes from papers and patents and keeps the source of every step. In a pilot on 11 acyclovir documents, it produced structured routes for nine. The other two were scans it could not read, and it reported them as unresolved. Chemists have not yet checked the extracted steps for correctness.</p>
+      </article>
+      <article class="paper feature" id="paper-bn">
+        <h3><a href="https://doi.org/10.1016/j.ssc.2025.116051">Efficient hybrid machine learning model for inverse design of porous boron nitride with high thermal conductivity</a></h3>
+        <p class="cite"><b>S. Khajeh</b>, A. Mayelifartash, A. Ranjbar, M. A. Abdol, S. Sadeghzadeh, G. Cuniberti, T. D. Kühne, H. Kaveh. <i>Solid State Communications</i> 404, 116051 (2025).</p>
+        <p>We trained a combined convolutional and multilayer perceptron network on molecular dynamics simulations. It predicts thermal conductivity from the pore pattern (R² = 0.99), and needs only 1,024 samples to search for better patterns. <a href="https://github.com/SaKhajeh/Materials-Informatics">See the model code</a>.</p>
+      </article>
+      <article class="paper" id="paper-dental">
+        <h3><a href="https://www.magiran.com/paper/1814364/the-effect-of-weight-fraction-silanization-and-size-of-fillers-on-the-mechanical-properties-of-an-experimental-sio2-dental-composite?lang=en">The effect of weight fraction, silanization and size of fillers on the mechanical properties of an experimental SiO₂ dental composite</a></h3>
+        <p class="cite"><b>S. Khaje</b>, M. Jamshidi. <i>Iranian Journal of Orthodontics</i> 13(1) (2018).</p>
+      </article>
+      <article class="paper">
+        <h3><a href="https://jdb1.sums.ac.ir/article_42547.html">The effect of aging and silanization on the mechanical properties of fumed silica-based dental composite</a></h3>
+        <p class="cite"><b>S. Khaje</b>, M. Jamshidi. <i>Journal of Dental Biomaterials</i> 2(4), 124–132 (2015).</p>
+      </article>
+      <details>
+        <summary>Conference papers from 2011</summary>
+        <ul>
+          <li>Fractal characteristics of phase separation morphology. Oral presentation, Polymer Processing Society Asia/Australia Regional Meeting.</li>
+          <li>Phase separation of ternary polymer-polymer-solvent system on patterned substrate. Polymer Processing Society Asia/Australia Regional Meeting.</li>
+          <li>Thermodynamic investigation of phase separation of binary and ternary polymeric mixtures. 3rd Technical Conference of Thermodynamics.</li>
+          <li>Evaluation of hydrophilic polymers (super absorbent) with water-soluble carboxylic groups on the remediation of soil contaminants. 5th National Conference and Exhibition on Environmental Engineering.</li>
+          <li>Study of biodegradable polymers for the removal of non-biodegradable synthetic polymers. 5th National Conference and Exhibition on Environmental Engineering.</li>
+          <li>Biosurfactants for removal of heavy metals in water. 2nd Iranian National Conference on Applied Research in Water Resources.</li>
+        </ul>
+      </details>
+    </div>
+  </section>
+
+  <section id="code" class="wrap split">
+    <h2>Code</h2>
+    <div class="body">
+      <article class="repo">
+        <h3><a href="https://github.com/SaKhajeh/AVRSeek-Conf">AVRSeek</a></h3>
+        <p>Extracts multi-step reaction routes from antiviral papers and patents. It reads text, tables and scheme images, including scanned pages in English, Russian and Chinese, then standardizes the compounds and exports JSON or Excel. Each step carries its evidence, and conflicts between sources are flagged. The prompts and schema are included.</p>
+        <p class="stack">FastAPI, React, RDKit, vision and language models</p>
+      </article>
+      <article class="repo">
+        <h3><a href="https://github.com/SaKhajeh/Materials-Informatics">Materials-Informatics</a></h3>
+        <p>The convolutional, perceptron and combined models for the inverse design of porous boron nitride.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="work" class="wrap split">
+    <h2>Work</h2>
+    <div class="body">
+      <p class="big">Alongside research, I have spent a decade evaluating technology startups, founding a few, and managing AI products.</p>
+      <dl class="dates jobs">
+        <div><dt>2024 to 2026</dt><dd><h3>AI product manager, YAR AI</h3><p>Led development of <a href="https://www.paiper.ir">Paiper</a>, a bilingual research assistant that searches papers, answers questions about PDFs and retrieves sources for academic work.</p></dd></div>
+        <div><dt>2023 to 2024</dt><dd><h3>Product manager, Danaboom</h3><p>Built a conversational adviser that helps students choose universities and careers.</p></dd></div>
+        <div><dt>2021 to 2022</dt><dd><h3>Product manager, Bitex</h3><p>Led AI and blockchain products and wrote the technical whitepapers that supported fundraising.</p></dd></div>
+        <div><dt>From 2021</dt><dd><h3>Researcher, Nano Energy Lab, IUST</h3><p>Applied machine learning to molecular modelling of two-dimensional materials.</p></dd></div>
+        <div><dt>2019 to 2021</dt><dd><h3>Product manager and co-founder, Abinno Startup Studio</h3><p>Co-founded Mantis, which used computer vision to prevent collisions between ships, and Abigene, which applied bioinformatics to aquaculture.</p></dd></div>
+        <div><dt>2016 to 2020</dt><dd><h3>Technology analyst, Iran Technology Fund</h3><p>Evaluated AI startups and helped fund companies in cheminformatics, bioinformatics and omics.</p></dd></div>
+      </dl>
+      <h3>National projects</h3>
+      <dl class="dates">
+        <div><dt>2023 to 2025</dt><dd>Feasibility study on founding AI operators, project manager<br><span>Technology Studies Institute and Ministry of ICT</span></dd></div>
+        <div><dt>2022</dt><dd>ICT workforce statistics, project supervisor<br><span>Ministry of ICT</span></dd></div>
+        <div><dt>2021</dt><dd>Smart farming, project supervisor<br><span>Center for Progress and Development of Iran</span></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap split">
+      <h2>Contact</h2>
+      <div class="body">
+        <p class="big">Write to me about research collaborations, AI for materials, or tools for scientists.</p>
+        <p class="mail"><a href="mailto:salman.khajeh68@sharif.edu">salman.khajeh68@sharif.edu</a></p>
+        <p class="chat"><button type="button" data-chat="telegram">Message me on Telegram</button> <button type="button" data-chat="whatsapp">Message me on WhatsApp</button></p>
+        <p><a href="https://github.com/SaKhajeh">SaKhajeh on GitHub</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+<script type="module" src="assets/scenes.js"></script>
+<script src="assets/contact.js" defer></script>
+</body>
+</html>
